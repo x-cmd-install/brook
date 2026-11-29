@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 15,204 · **Forks**: 2,363 · **Open issues**: 1,007 · **Contributors**: 16
+- **Stars**: 15,204 · **Forks**: 2,361 · **Open issues**: 1,007 · **Contributors**: 16
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 0 | 0 | 0 | 0 | 9 |
-| last60d | 2026-09-29 | 0 | 0 | 0 | 0 | 1 | 10 |
-| 90d | 2026-08-30 | 1 | 0 | 0 | 1 | 2 | 15 |
-| last180d | 2026-06-01 | 1 | 0 | 0 | 1 | 2 | 15 |
-| 360d | 2025-12-03 | 2 | 3 | 2 | 2 | 6 | 23 |
-| last720d | 2024-12-08 | 4 | 3 | 2 | 17 | 9 | 53 |
+| 30d | 2026-10-30 | 0 | 0 | 0 | 0 | 0 | 9 |
+| last60d | 2026-09-30 | 0 | 0 | 0 | 0 | 1 | 10 |
+| 90d | 2026-08-31 | 1 | 0 | 0 | 1 | 2 | 15 |
+| last180d | 2026-06-02 | 1 | 0 | 0 | 1 | 2 | 15 |
+| 360d | 2025-12-04 | 2 | 3 | 2 | 2 | 6 | 23 |
+| last720d | 2024-12-09 | 4 | 3 | 2 | 17 | 9 | 53 |
 
 ## Release assets
 
@@ -117,4 +117,4 @@ Install metadata for brook lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T07:41:04Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:06:57Z._
