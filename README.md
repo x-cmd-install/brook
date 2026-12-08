@@ -30,9 +30,9 @@ Overall score: **4.6 / 10**
 
 Lowest-scoring checks:
 
+- **Code-Review** (0/10) — Found 0/24 approved changesets -- score normalized to 0
 - **Security-Policy** (3/10) — security policy file detected
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Code-Review** (0/10) — Found 0/24 approved changesets -- score normalized to 0
 
 ## Source
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 0 | 0 | 0 | 0 | 9 |
-| last60d | 2026-10-07 | 0 | 0 | 0 | 0 | 1 | 10 |
-| 90d | 2026-09-07 | 1 | 0 | 0 | 1 | 2 | 15 |
-| last180d | 2026-06-09 | 1 | 0 | 0 | 1 | 2 | 15 |
-| 360d | 2025-12-11 | 2 | 3 | 2 | 2 | 6 | 23 |
-| last720d | 2024-12-16 | 4 | 3 | 2 | 17 | 9 | 51 |
+| 30d | 2026-11-08 | 0 | 0 | 0 | 0 | 0 | 6 |
+| last60d | 2026-10-09 | 0 | 0 | 0 | 0 | 1 | 10 |
+| 90d | 2026-09-09 | 1 | 0 | 0 | 1 | 2 | 15 |
+| last180d | 2026-06-11 | 1 | 0 | 0 | 1 | 2 | 15 |
+| 360d | 2025-12-13 | 2 | 3 | 2 | 2 | 6 | 23 |
+| last720d | 2024-12-18 | 4 | 3 | 2 | 17 | 9 | 51 |
 
 ## Release assets
 
@@ -108,6 +108,16 @@ Lowest-scoring checks:
 | [ipio_windows_amd64.exe](https://github.com/txthinking/brook/releases/download/v20270101/ipio_windows_amd64.exe) | 31.0 MiB | `native/win/x64` |
 | [ipio_windows_arm64.exe](https://github.com/txthinking/brook/releases/download/v20270101/ipio_windows_arm64.exe) | 29.0 MiB | `native/win/arm64` |
 
+## Distribution status
+
+Reported by **15** distros on [repology.org](https://repology.org/project/brook). **9** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `20270101` | ✅ latest |
+| Homebrew | `20270101` | ✅ latest |
+| Nix unstable | `20270101` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for brook lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `brook` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -117,4 +127,4 @@ Install metadata for brook lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:13:26Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T10:47:13Z._
