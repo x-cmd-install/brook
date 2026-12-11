@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 0 | 0 | 0 | 0 | 6 |
-| last60d | 2026-10-11 | 0 | 0 | 0 | 0 | 1 | 10 |
-| 90d | 2026-09-11 | 1 | 0 | 0 | 1 | 2 | 15 |
-| last180d | 2026-06-13 | 1 | 0 | 0 | 1 | 2 | 15 |
-| 360d | 2025-12-15 | 2 | 3 | 2 | 2 | 6 | 23 |
-| last720d | 2024-12-20 | 4 | 3 | 2 | 16 | 8 | 51 |
+| 30d | 2026-11-11 | 0 | 0 | 0 | 0 | 0 | 6 |
+| last60d | 2026-10-12 | 0 | 0 | 0 | 0 | 1 | 10 |
+| 90d | 2026-09-12 | 1 | 0 | 0 | 1 | 2 | 15 |
+| last180d | 2026-06-14 | 1 | 0 | 0 | 1 | 2 | 15 |
+| 360d | 2025-12-16 | 2 | 3 | 2 | 2 | 6 | 23 |
+| last720d | 2024-12-21 | 4 | 3 | 2 | 16 | 8 | 51 |
 
 ## Release assets
 
@@ -117,4 +117,4 @@ Install metadata for brook lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T14:17:09Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T14:52:09Z._
