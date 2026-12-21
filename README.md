@@ -14,11 +14,11 @@ x install brook
 
 ## Code insight
 
-Total: **9,899** lines of code across **76** files in the top 5 languages.
+Total: **10,025** lines of code across **77** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 9,117 | 792 | 483 | 63 |
+| Go | 9,243 | 809 | 493 | 64 |
 | Css | 336 | 1 | 2 | 2 |
 | Json | 227 | 0 | 0 | 2 |
 | Html | 123 | 0 | 5 | 1 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v20270101` (2026-09-14)
-- **Last commit**: 2026-11-25
+- **Last commit**: 2026-12-21
 - **Assets in release**: 38
 
 ## Popularity
 
-- **Stars**: 15,225 · **Forks**: 2,353 · **Open issues**: 1,007 · **Contributors**: 16
+- **Stars**: 15,224 · **Forks**: 2,353 · **Open issues**: 1,007 · **Contributors**: 17
 
 ## Totals (cumulative)
 
-- **Releases**: 7 · **Merged PRs**: 22 · **Open PRs**: 3 · **Closed issues**: 985 · **Open issues**: 22 · **Commits**: 879
+- **Releases**: 7 · **Merged PRs**: 23 · **Open PRs**: 2 · **Closed issues**: 986 · **Open issues**: 21 · **Commits**: 881
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 0 | 1 | 0 | 0 | 2 |
-| last60d | 2026-10-21 | 0 | 0 | 1 | 0 | 0 | 10 |
-| 90d | 2026-09-21 | 0 | 0 | 1 | 1 | 1 | 12 |
-| last180d | 2026-06-23 | 1 | 0 | 1 | 1 | 2 | 15 |
-| 360d | 2025-12-25 | 2 | 3 | 3 | 2 | 4 | 23 |
-| last720d | 2024-12-30 | 4 | 3 | 3 | 16 | 8 | 51 |
+| 30d | 2026-11-21 | 0 | 1 | 0 | 0 | 0 | 1 |
+| last60d | 2026-10-22 | 0 | 1 | 0 | 0 | 0 | 10 |
+| 90d | 2026-09-22 | 0 | 1 | 0 | 1 | 1 | 11 |
+| last180d | 2026-06-24 | 1 | 1 | 0 | 1 | 2 | 16 |
+| 360d | 2025-12-26 | 2 | 4 | 2 | 2 | 4 | 23 |
+| last720d | 2024-12-31 | 4 | 4 | 2 | 16 | 8 | 53 |
 
 ## Release assets
 
@@ -108,6 +108,16 @@ Lowest-scoring checks:
 | [ipio_windows_amd64.exe](https://github.com/txthinking/brook/releases/download/v20270101/ipio_windows_amd64.exe) | 31.0 MiB | `native/win/x64` |
 | [ipio_windows_arm64.exe](https://github.com/txthinking/brook/releases/download/v20270101/ipio_windows_arm64.exe) | 29.0 MiB | `native/win/arm64` |
 
+## Distribution status
+
+Reported by **15** distros on [repology.org](https://repology.org/project/brook). **9** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `20270101` | ✅ latest |
+| Homebrew | `20270101` | ✅ latest |
+| Nix unstable | `20270101` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for brook lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `brook` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -117,4 +127,4 @@ Install metadata for brook lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:43:49Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:14:45Z._
