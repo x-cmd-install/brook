@@ -14,15 +14,15 @@ x install brook
 
 ## Code insight
 
-Total: **10,025** lines of code across **77** files in the top 5 languages.
+Total: **11,405** lines of code across **94** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Go | 9,243 | 809 | 493 | 64 |
+| JavaScript | 1,476 | 77 | 58 | 25 |
 | Css | 336 | 1 | 2 | 2 |
 | Json | 227 | 0 | 0 | 2 |
 | Html | 123 | 0 | 5 | 1 |
-| JavaScript | 96 | 12 | 12 | 8 |
 
 ## OpenSSF Scorecard
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v20270101` (2026-09-14)
-- **Last commit**: 2026-12-21
+- **Last commit**: 2026-12-30
 - **Assets in release**: 38
 
 ## Popularity
 
-- **Stars**: 15,224 · **Forks**: 2,351 · **Open issues**: 1,007 · **Contributors**: 17
+- **Stars**: 15,225 · **Forks**: 2,350 · **Open issues**: 1,007 · **Contributors**: 17
 
 ## Totals (cumulative)
 
-- **Releases**: 7 · **Merged PRs**: 23 · **Open PRs**: 2 · **Closed issues**: 986 · **Open issues**: 21 · **Commits**: 881
+- **Releases**: 7 · **Merged PRs**: 23 · **Open PRs**: 2 · **Closed issues**: 986 · **Open issues**: 21 · **Commits**: 885
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 1 | 0 | 0 | 0 | 1 |
-| last60d | 2026-10-30 | 0 | 1 | 0 | 0 | 0 | 10 |
-| 90d | 2026-09-30 | 0 | 1 | 0 | 0 | 1 | 11 |
-| last180d | 2026-07-02 | 1 | 1 | 0 | 1 | 2 | 16 |
-| 360d | 2026-01-03 | 1 | 4 | 2 | 1 | 4 | 22 |
-| last720d | 2025-01-08 | 4 | 4 | 2 | 16 | 8 | 52 |
+| 30d | 2026-11-30 | 0 | 1 | 0 | 0 | 0 | 5 |
+| last60d | 2026-10-31 | 0 | 1 | 0 | 0 | 0 | 14 |
+| 90d | 2026-10-01 | 0 | 1 | 0 | 0 | 1 | 15 |
+| last180d | 2026-07-03 | 1 | 1 | 0 | 1 | 2 | 20 |
+| 360d | 2026-01-04 | 1 | 4 | 2 | 1 | 4 | 26 |
+| last720d | 2025-01-09 | 4 | 4 | 2 | 16 | 8 | 56 |
 
 ## Release assets
 
@@ -108,16 +108,6 @@ Lowest-scoring checks:
 | [ipio_windows_amd64.exe](https://github.com/txthinking/brook/releases/download/v20270101/ipio_windows_amd64.exe) | 31.0 MiB | `native/win/x64` |
 | [ipio_windows_arm64.exe](https://github.com/txthinking/brook/releases/download/v20270101/ipio_windows_arm64.exe) | 29.0 MiB | `native/win/arm64` |
 
-## Distribution status
-
-Reported by **15** distros on [repology.org](https://repology.org/project/brook). **9** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `20270101` | ✅ latest |
-| Homebrew | `20270101` | ✅ latest |
-| Nix unstable | `20270101` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for brook lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `brook` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -127,4 +117,4 @@ Install metadata for brook lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T06:56:14Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T05:59:46Z._
