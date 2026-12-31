@@ -14,12 +14,12 @@ x install brook
 
 ## Code insight
 
-Total: **11,405** lines of code across **94** files in the top 5 languages.
+Total: **11,466** lines of code across **94** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Go | 9,243 | 809 | 493 | 64 |
-| JavaScript | 1,476 | 77 | 58 | 25 |
+| JavaScript | 1,537 | 86 | 59 | 25 |
 | Css | 336 | 1 | 2 | 2 |
 | Json | 227 | 0 | 0 | 2 |
 | Html | 123 | 0 | 5 | 1 |
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v20270101` (2026-09-14)
-- **Last commit**: 2026-12-30
+- **Last commit**: 2026-12-31
 - **Assets in release**: 38
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 7 · **Merged PRs**: 23 · **Open PRs**: 2 · **Closed issues**: 986 · **Open issues**: 21 · **Commits**: 885
+- **Releases**: 7 · **Merged PRs**: 23 · **Open PRs**: 2 · **Closed issues**: 986 · **Open issues**: 21 · **Commits**: 886
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 1 | 0 | 0 | 0 | 5 |
-| last60d | 2026-10-31 | 0 | 1 | 0 | 0 | 0 | 14 |
-| 90d | 2026-10-01 | 0 | 1 | 0 | 0 | 1 | 15 |
-| last180d | 2026-07-03 | 1 | 1 | 0 | 1 | 2 | 20 |
-| 360d | 2026-01-04 | 1 | 4 | 2 | 1 | 4 | 26 |
-| last720d | 2025-01-09 | 4 | 4 | 2 | 16 | 8 | 56 |
+| 30d | 2026-12-01 | 0 | 1 | 0 | 0 | 0 | 6 |
+| last60d | 2026-11-01 | 0 | 1 | 0 | 0 | 0 | 15 |
+| 90d | 2026-10-02 | 0 | 1 | 0 | 0 | 1 | 16 |
+| last180d | 2026-07-04 | 1 | 1 | 0 | 1 | 2 | 21 |
+| 360d | 2026-01-05 | 1 | 4 | 2 | 1 | 4 | 27 |
+| last720d | 2025-01-10 | 4 | 4 | 2 | 16 | 8 | 57 |
 
 ## Release assets
 
@@ -117,4 +117,4 @@ Install metadata for brook lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T05:59:46Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:06:31Z._
